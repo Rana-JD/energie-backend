@@ -1,0 +1,14 @@
+{
+  "name": "energie-dashboard-backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "@serialport/parser-readline": "^13.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "serialport": "^13.0.0"
+  }
+}
